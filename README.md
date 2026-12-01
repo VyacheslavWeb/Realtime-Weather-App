@@ -3,7 +3,7 @@
 **Realtime Weather App** — это веб-приложение для просмотра погоды с использованием OpenWeather API. Написано на чистом JS.
 
 🌐 Просмотр:
-[Realtime Weather App](https://adamchereshniuk.github.io/Realtime-Weather-App/)
+[Realtime Weather App](https://vyacheslavweb.github.io/Realtime-Weather-App/)
 
 ### 🛠️ Технологии:
 
